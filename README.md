@@ -35,10 +35,10 @@
 
 ### stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=z3r0index&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=e8b33d&icon_color=e8b33d" alt="github stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=z3r0index&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=e8b33d" alt="top langs" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=zerobuxks&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=e8b33d&icon_color=e8b33d" alt="github stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zerobuxks&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=e8b33d" alt="top langs" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=z3r0index&theme=dark&hide_border=true&background=0D1117&ring=e8b33d&fire=e8b33d&currStreakLabel=e8b33d" alt="streak stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zerobuxks&theme=dark&hide_border=true&background=0D1117&ring=e8b33d&fire=e8b33d&currStreakLabel=e8b33d" alt="streak stats" />
 </p>
