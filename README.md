@@ -2,13 +2,13 @@
 <p align="center"><i>fart on a lit match to make a homemade flamethrower</i></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=z3r0index&style=flat-square&color=e8b33d" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=zerobuxks&style=flat-square&color=e8b33d" alt="profile views" />
 </p>
 
 ---
 
 ### about
--my source of income is selling empty vapes to middle schoolers
+-my source of income is selling burnt vapes to middle schoolers
 -what are they gonna do? tell their parents?
 ### random shit
 
